@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮ナビ | 関西の干潟・汽水域で生き物探し</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>🦀 潮ナビ</h1>
+  <p class="subtitle">関西の干潟・汽水域で、生き物探しに最適な場所と時間を見つけよう</p>
+</header>
+
+<main>
+  <form id="search-form" class="search-form">
+    <div class="field">
+      <label for="date">日付</label>
+      <input type="date" id="date" name="date" required>
+    </div>
+    <div class="field">
+      <label for="prefecture">エリア</label>
+      <select id="prefecture" name="prefecture">
+        <option value="">すべて</option>
+      </select>
+    </div>
+    <button type="submit">この日のおすすめを探す</button>
+  </form>
+
+  <div id="status" class="status" hidden></div>
+
+  <section id="results" class="results"></section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>ご利用にあたって</strong></p>
+  <ul>
+    <li>潮汐データは <a href="https://tide736.net/" target="_blank" rel="noopener">tide736.net</a> の推算値、天気データは <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> によるものです。いずれも公式の潮汐表・気象予報の代替にはなりません。安全に関わる最終判断は現地の状況とあわせてご自身で行ってください。</li>
+    <li>先すぎる日付は天気予報の対象外のため、季節の平年値による目安表示になります。</li>
+    <li>場所によっては漁業権や希少種保護のルールがあります。採集の可否は現地の掲示・自治体情報を確認してください。</li>
+    <li>座標・アクセス情報は概算です。訪問前に地図アプリ等で最新情報をご確認ください。</li>
+  </ul>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
